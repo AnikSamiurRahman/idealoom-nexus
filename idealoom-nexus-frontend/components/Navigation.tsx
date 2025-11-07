@@ -15,6 +15,7 @@ export function Navigation() {
     }
   };
 
+  // Get human-readable chain name from chain ID
   const getChainName = (id: number | null) => {
     if (!id) return "";
     switch (id) {
