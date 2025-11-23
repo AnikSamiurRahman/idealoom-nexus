@@ -34,7 +34,7 @@ IdeaLoom Nexus is a blockchain-based dApp that allows users to submit innovation
 ## Tech Stack
 
 - **Blockchain**: Ethereum (Sepolia testnet)
-- **Encryption**: FHEVM v0.9
+- **Encryption**: FHEVM v0.9.1
 - **Frontend**: Next.js 15, React, TypeScript
 - **Web3**: ethers.js v6
 - **Styling**: Tailwind CSS
