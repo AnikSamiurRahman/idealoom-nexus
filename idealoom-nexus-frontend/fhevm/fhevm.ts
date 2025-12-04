@@ -23,6 +23,9 @@ export class FhevmError extends Error {
  * 
  * Note: We don't check fhevm_relayer_metadata here because it's only
  * created AFTER mock initialization. ChainId 31337 is sufficient.
+ * 
+ * @param chainId - Optional chain ID to check, defaults to localStorage value
+ * @returns true if running in mock mode
  */
 export function isMockMode(chainId?: number): boolean {
   if (typeof window === "undefined") return false;

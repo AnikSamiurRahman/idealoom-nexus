@@ -19,6 +19,7 @@ export function useFhevm(): UseFhevmReturn {
   const [error, setError] = useState<Error | null>(null);
   
   // Use ref to track initialization attempts and prevent infinite loops
+  // This prevents race conditions during concurrent initialization calls
   const initializingRef = useRef(false);
   const initializedChainRef = useRef<number | null>(null);
 
