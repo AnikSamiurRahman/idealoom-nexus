@@ -8,6 +8,7 @@ import "@openzeppelin/contracts/access/AccessControl.sol";
 /// @title IdeaLoom Nexus - Enterprise Innovation Management with Privacy-First Evaluation
 /// @notice Allows anonymous encrypted idea submission, blind evaluation, homomorphic ranking, and selective identity reveal
 /// @dev Uses FHEVM for fully homomorphic operations on encrypted data
+/// @author AnikSamiurRahman
 contract IdeaLoomNexus is ZamaEthereumConfig, AccessControl {
     bytes32 public constant EVALUATOR_ROLE = keccak256("EVALUATOR_ROLE");
     
